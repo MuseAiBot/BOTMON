@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # BOTMON // Prompt Boy Advance
 
 <img width="1822" height="896" alt="Screenshot 2026-11-17 202731" src="https://github.com/user-attachments/assets/0038caf1-0713-410e-8492-426a1fc64acf" />
