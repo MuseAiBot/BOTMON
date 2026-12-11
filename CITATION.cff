@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use BOTMON, please cite it as below."
+type: software
+title: BOTMON
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "BOTMON // Prompt Boy Advance A dark robotic static site package for the BOTMON AI creature-collector concept."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/BOTMON"
+url: "https://museaibot.github.io/BOTMON/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
