@@ -2,7 +2,6 @@
 
 # BOTMON
 
-![Botmon](assets/hero.svg)
 
 > BOTMON // Prompt Boy Advance A dark robotic static site package for the BOTMON AI creature-collector concept.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
